@@ -1,0 +1,15 @@
+
+
+button{
+    height: 100px;
+    width: 200px;
+
+}
+
+#tudo{
+
+    display: grid;
+    grid-template-rows: 1f,1f;
+    justify-items: center;
+
+}
